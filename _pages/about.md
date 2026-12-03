@@ -42,6 +42,13 @@ Publications
 * **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023) - Co-author
   * Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
 
+Research Interests
+======
+
+* LLM Reasoning and Reinforcement Learning
+* Hallucination in Vision-Language Models (VLM)
+* LLM Truthfulness and Interpretability
+
 Skills
 ======
 
